@@ -78,7 +78,7 @@ export function DashboardHeader({
               type="button"
               role="tab"
               aria-selected={view === "dashboard"}
-              className={`border-b-2 px-0 pb-2 pt-1 text-sm font-medium transition ${
+              className={`whitespace-nowrap border-b-2 px-0 pb-2 pt-1 text-sm font-medium transition ${
                 view === "dashboard"
                   ? "border-primary text-foreground"
                   : "border-transparent text-muted-foreground hover:text-foreground"
@@ -91,7 +91,7 @@ export function DashboardHeader({
               type="button"
               role="tab"
               aria-selected={view === "sessions"}
-              className={`border-b-2 px-0 pb-2 pt-1 text-sm font-medium transition ${
+              className={`whitespace-nowrap border-b-2 px-0 pb-2 pt-1 text-sm font-medium transition ${
                 view === "sessions"
                   ? "border-primary text-foreground"
                   : "border-transparent text-muted-foreground hover:text-foreground"
@@ -104,7 +104,7 @@ export function DashboardHeader({
               type="button"
               role="tab"
               aria-selected={view === "models"}
-              className={`border-b-2 px-0 pb-2 pt-1 text-sm font-medium transition ${
+              className={`whitespace-nowrap border-b-2 px-0 pb-2 pt-1 text-sm font-medium transition ${
                 view === "models"
                   ? "border-primary text-foreground"
                   : "border-transparent text-muted-foreground hover:text-foreground"
@@ -117,7 +117,7 @@ export function DashboardHeader({
               type="button"
               role="tab"
               aria-selected={view === "daily"}
-              className={`border-b-2 px-0 pb-2 pt-1 text-sm font-medium transition ${
+              className={`whitespace-nowrap border-b-2 px-0 pb-2 pt-1 text-sm font-medium transition ${
                 view === "daily"
                   ? "border-primary text-foreground"
                   : "border-transparent text-muted-foreground hover:text-foreground"
@@ -130,7 +130,7 @@ export function DashboardHeader({
               type="button"
               role="tab"
               aria-selected={view === "monthly"}
-              className={`border-b-2 px-0 pb-2 pt-1 text-sm font-medium transition ${
+              className={`whitespace-nowrap border-b-2 px-0 pb-2 pt-1 text-sm font-medium transition ${
                 view === "monthly"
                   ? "border-primary text-foreground"
                   : "border-transparent text-muted-foreground hover:text-foreground"
@@ -143,7 +143,7 @@ export function DashboardHeader({
               type="button"
               role="tab"
               aria-selected={view === "projects"}
-              className={`border-b-2 px-0 pb-2 pt-1 text-sm font-medium transition ${
+              className={`whitespace-nowrap border-b-2 px-0 pb-2 pt-1 text-sm font-medium transition ${
                 view === "projects"
                   ? "border-primary text-foreground"
                   : "border-transparent text-muted-foreground hover:text-foreground"
@@ -156,7 +156,7 @@ export function DashboardHeader({
               type="button"
               role="tab"
               aria-selected={view === "settings"}
-              className={`border-b-2 px-0 pb-2 pt-1 text-sm font-medium transition ${
+              className={`whitespace-nowrap border-b-2 px-0 pb-2 pt-1 text-sm font-medium transition ${
                 view === "settings"
                   ? "border-primary text-foreground"
                   : "border-transparent text-muted-foreground hover:text-foreground"
@@ -170,7 +170,7 @@ export function DashboardHeader({
                 type="button"
                 role="tab"
                 aria-selected={view === "logs"}
-                className={`border-b-2 px-0 pb-2 pt-1 text-sm font-medium transition ${
+                className={`whitespace-nowrap border-b-2 px-0 pb-2 pt-1 text-sm font-medium transition ${
                   view === "logs"
                     ? "border-primary text-foreground"
                     : "border-transparent text-muted-foreground hover:text-foreground"
